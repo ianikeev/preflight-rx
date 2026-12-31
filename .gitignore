@@ -1,0 +1,28 @@
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+.dir-locals-2.el
+
+# ooRexx compiled files
+*.rxo
+*.rex
+*.orx
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.orig
+*.swp
+*.swo
+
+# Test artifacts
+/tests/tmp/
+/tests/output/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
