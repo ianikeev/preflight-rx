@@ -7,8 +7,6 @@
 
 # ooRexx compiled files
 *.rxo
-*.rex
-*.orx
 
 # Temporary files
 *.tmp
