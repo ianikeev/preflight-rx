@@ -16,7 +16,7 @@ replacement files have been staged and validated successfully.
 ## Requirements
 
 - Open Object Rexx (ooRexx) 5.2 or later.
-  
+
 ## License
 
 GPL-3.0-or-later. See [LICENSE](LICENSE).
